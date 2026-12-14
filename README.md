@@ -2,7 +2,7 @@
   <img src="./assets/lagoon.svg" width="100%" alt="Fernando Ferreira · Olá, mundo! Ciao, mondo! Hello, world!" />
 </p>
 
-I’m **Fernando** (he/him), a Computer Science student at **Ca’ Foscari University of Venice**. Right now, I’m building a web app for **my mom’s restaurant**.
+I’m **Fernando**, a Computer Science student at **Ca’ Foscari University of Venice**. Right now, I’m building a web app for **my mom’s restaurant**.
 
 I got into programming to save money on software. Would I spend an entire weekend coding to save €5 on an app? Absolutely.
 
