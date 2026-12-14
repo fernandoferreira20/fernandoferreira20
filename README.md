@@ -1,110 +1,70 @@
-## Hi, I am Fernando Ferreira
-
-- 🔭 I’m currently working on my mom's restaurant's WebApp
-- 🌱 I’m currently studying Computer Science
-- 🤔 I’m looking for help with a way to improve my programming skills
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I got into programming because I would like to develop things on my own, so I would not have to pay for many things!
-
----
-
-### 🤖 Languages and Technologies
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C" 
-    title="C"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C++" 
-    title="C++"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<br><br>
-
----
-
-### 🤝 Connect with me
-
-<p align="left">
-    <a href="#" target="_blank">
-        <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="#" target="_blank">
-        <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-    </a>
-    <a href="#" target="_blank">
-        <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-    </a>
-    <a href="https://github.com/fernandoferreira20?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total Stars" 
-            title="Total GitHub Stars" 
-            src="https://custom-icon-badges.demolab.com/github/stars/fernandoferreira20?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
-        />
-    </a>
-    <a href="https://github.com/fernandoferreira20?tab=followers">
-        <img 
-            alt="Followers" 
-            title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/fernandoferreira20?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white"
-        />
-    </a>
+<p align="center">
+  <img src="./assets/lagoon.svg" width="100%" alt="Fernando Ferreira · From Mozambique to Venice, Italy. Olá, mundo! Ciao, mondo! Hello, world!" />
 </p>
 
-## 
+I’m **Fernando** (he/him), a Computer Science student at **Ca’ Foscari University of Venice**. Right now, I’m building a web app for **my mom’s restaurant**.
 
+I got into programming to save money on software. Would I spend an entire weekend coding to save €5 on an app? Absolutely.
+
+<p>
+  <a href="https://www.linkedin.com/in/fernando-ferreira-j%C3%BAnior-307392325"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.instagram.com/fernado_ferreira_jr/"><img src="./assets/instagram.svg" height="28" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:fernandojrferreira970@gmail.com"><img src="./assets/email.svg" height="28" alt="Email Fernando" /></a>
+</p>
+
+## <img src="./assets/spark.svg" width="23" alt="" /> Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fernandoferreira20/receipt-generator-js"><img src="./assets/cafe.svg" width="100%" alt="Receipt Generator source code" /></a>
+      <p><strong><a href="https://github.com/fernandoferreira20/receipt-generator-js">Receipt Generator</a></strong> · <a href="https://fernandoferreira20.github.io/receipt-generator-js/">Live demo ↗</a></p>
+      Add items to a coffee order, preview the receipt and export it as a PDF.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fernandoferreira20/Shadow_Dungeon"><img src="./assets/dungeon.svg" width="100%" alt="Shadow Dungeon source code" /></a>
+      <p><strong><a href="https://github.com/fernandoferreira20/Shadow_Dungeon">Shadow Dungeon</a></strong></p>
+      Three classmates and I built this dungeon crawler in C. Dice rolls decide each battle.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fernandoferreira20/study-organizer-js"><img src="./assets/study.svg" width="100%" alt="Study Organizer source code" /></a>
+      <p><strong><a href="https://github.com/fernandoferreira20/study-organizer-js">Study Organizer</a></strong></p>
+      Organize assignments by subject and deadline. Your browser saves your progress.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fernandoferreira20/open-research-repository"><img src="./assets/archive.svg" width="100%" alt="Open Research Repository source code" /></a>
+      <p><strong><a href="https://github.com/fernandoferreira20/open-research-repository">Open Research Repository</a></strong></p>
+      I’m building a searchable archive where researchers can share papers and datasets.
+    </td>
+  </tr>
+</table>
+
+## <img src="./assets/terminal.svg" width="23" alt="" /> Languages & technologies
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="34" alt="HTML" title="HTML" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="34" alt="CSS" title="CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="34" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="34" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="34" alt="C" title="C" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="34" alt="C++" title="C++" />
+</p>
+
+I’m working on writing code that’s easier to read. If you spot a function you’d simplify, I’d love to see how you’d rewrite it.
+
+## <img src="./assets/pixel-snake.svg" width="24" alt="" /> GitHub activity
+
+<p>
+  <a href="https://github.com/fernandoferreira20?tab=repositories&amp;sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/fernandoferreira20?style=for-the-badge&amp;label=Stars&amp;logo=star&amp;logoColor=FFD085&amp;labelColor=19223F&amp;color=9B5124" alt="Total stars" /></a>
+  <a href="https://github.com/fernandoferreira20?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/fernandoferreira20?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;logoColor=94E9CA&amp;labelColor=19223F&amp;color=176251" alt="GitHub followers" /></a>
+</p>
+
+<!-- These two files come from the existing snake workflow on the output branch. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="A snake eating the squares on my GitHub contribution graph" src="https://raw.githubusercontent.com/fernandoferreira20/fernandoferreira20/output/github-contribution-grid-snake.svg" />
 </picture>
-
-[![readme](https://github-readme-stats.vercel.app/api/pin/?username=fernandoferreira20&repo=fernandoferreira20&theme=react)](https://github.com/fernandoferreira20/fernandoferreira20)
