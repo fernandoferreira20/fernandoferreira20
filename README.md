@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/lagoon.svg" width="100%" alt="Fernando Ferreira · From Mozambique to Venice, Italy. Olá, mundo! Ciao, mondo! Hello, world!" />
+  <img src="./assets/lagoon.svg" width="100%" alt="Fernando Ferreira · Olá, mundo! Ciao, mondo! Hello, world!" />
 </p>
 
 I’m **Fernando** (he/him), a Computer Science student at **Ca’ Foscari University of Venice**. Right now, I’m building a web app for **my mom’s restaurant**.
@@ -40,6 +40,11 @@ I got into programming to save money on software. Would I spend an entire weeken
     </td>
   </tr>
 </table>
+
+<details>
+  <summary>🎮 Press <kbd>START</kbd> for a side quest</summary>
+  <p>We hid the Konami Code in <a href="https://github.com/fernandoferreira20/Shadow_Dungeon">Shadow Dungeon</a>. Can you find the C function that checks for it?</p>
+</details>
 
 ## <img src="./assets/terminal.svg" width="23" alt="" /> Languages & technologies
 
